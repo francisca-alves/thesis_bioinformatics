@@ -23,6 +23,10 @@ flowchart LR
 
 *The simulated family. Because it is known, every pair's true relatedness is known too.*
 
+<img src="docs/figures/simulations/PO2.png" alt="Parent-offspring IBD estimates from lcMLkin, NgsRelate and PLINK at 1x, 2x and 10x coverage" width="560">
+
+*Parent-offspring estimates from three tools at 1×, 2× and 10× coverage. J7, J8 and J9 are the probabilities of sharing 2, 1 or 0 gene copies by descent, and the dashed lines are the expected values. More in [docs/figures/simulations](docs/figures/simulations).*
+
 - Each run writes to its own folder (`<sim>/<damage>/cov<depth>/`), so runs are independent and can be repeated one at a time.
 - Each tool has its own output format. All of them are converted to one table (pair, IBD estimates, coverage, damage, true relationship, tool) so the tools can be compared in one analysis.
 
@@ -33,7 +37,7 @@ pipelines/       Entry points: fullSim2.sh (one run), runALL.sh (all runs), full
 scripts/         Steps by stage: setup, simulation, mapping, kinship, real_data, evaluation
 helper_files/    Python helpers (output parsers, true IBD, RMSE) and small static inputs
 results/         Merged result tables across all simulations
-docs/figures/    Figure used in this README
+docs/figures/    Pedigree diagram and simulation result plots from the thesis
 ```
 
 `helper_files/SNPbam2vcf.*.py` and `lcmlkinv2.py` are modified versions of scripts distributed with lcMLkin.
