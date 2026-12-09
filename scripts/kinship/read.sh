@@ -1,5 +1,5 @@
 # Must run on conda env py2 ##
-# cmd line: source ./read.sh xx 
+# cmd line: source ./scripts/kinship/read.sh xx 
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate py2
 

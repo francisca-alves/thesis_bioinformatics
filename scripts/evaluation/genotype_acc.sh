@@ -1,6 +1,6 @@
 # get path to fasta files with haplotypes
 
-# screen -S manyKinships -L -Logfile sim1/no_deam/cov10/many_kinships.log -dm bash -c "source ./genotype_acc.sh $PWD/sim1/no_deam/cov10 $PWD"
+# screen -S manyKinships -L -Logfile sim1/no_deam/cov10/many_kinships.log -dm bash -c "source ./scripts/evaluation/genotype_acc.sh $PWD/sim1/no_deam/cov10 $PWD"
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate thesis
 

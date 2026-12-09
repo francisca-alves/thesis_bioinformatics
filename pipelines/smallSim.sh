@@ -20,7 +20,7 @@ conda activate thesis
 
 # for i in $(ls $original_path/variable_sites/*txt)
 #     do 
-#         python make_invariable.py $i
+#         python scripts/setup/make_invariable.py $i
 #     done
 
 # ## SIMULATE NGSNGS READS - START ##
@@ -92,60 +92,60 @@ awk '{split($2,a,"/"); sub(/\.bam$/, "", a[length(a)]); $2=a[length(a)]; print}'
 
 # ## LCMLKIN - START ##
 # # Includes special type of variant Calling for lcmlkin
-# ./lcmlkin.sh $basedir
+# ./scripts/kinship/lcmlkin.sh $basedir
 # cd $original_path
 # ## LCMLKIN - END ##
 
 # # for curiosity sake, calculate accuracy of genotype calls for bcftools and lcmlkin vcf.
 # # # screen -S geno_acc_$1_$2_cov$3 -L -Logfile $basedir/many_kinships.log -dm bash -c "source ./genotype_acc_fast.sh $basedir $original_path"
-# # source ./genotype_acc.sh $basedir $original_path
+# # source ./scripts/evaluation/genotype_acc.sh $basedir $original_path
 
 # # #### READ_lcmlkin - START #####
 # # # uses vcf from lcmlkin
-# # ./read.sh $basedir allbams_lcmlkin READ_lcmlkin
+# # ./scripts/kinship/read.sh $basedir allbams_lcmlkin READ_lcmlkin
 # # cd $original_path
 # # #### READ_lcmlkin - END #####
 
 # # ### READ - START #####
 # # ## uses vcf from bcftools
-# # ./read.sh $basedir allbams_final READ
+# # ./scripts/kinship/read.sh $basedir allbams_final READ
 # # cd $original_path
 # # ##### READ_lcmlkin - END #####
 
 # # ##### PLINK_lcmlkin - START #####
 # # ## uses vcf from lcmlkin
-# # ./plink.sh $basedir allbams_lcmlkin plink_lcmlkin $original_path 
+# # ./scripts/kinship/plink.sh $basedir allbams_lcmlkin plink_lcmlkin $original_path 
 # # ##### PLINK_lcmlkin - START #####
 
 # #### PLINK - START #####
 # # uses vcf from bcftools
-# ./plink.sh $basedir allbams_final plink $original_path 
+# ./scripts/kinship/plink.sh $basedir allbams_final plink $original_path 
 # #### PLINK - START #####
 
 # ##### KING_lcmlkin - START #####
 # ## uses vcf from lcmlkin
-# ./king.sh $basedir allbams_lcmlkin KING_lcmlkin $original_path
+# ./scripts/kinship/king.sh $basedir allbams_lcmlkin KING_lcmlkin $original_path
 # ##### KING_lcmlkin - END #####
 
 # ##### KING - START #####
 # ## uses vcf from bcftools
-# ./king.sh $basedir allbams_final KING $original_path
+# ./scripts/kinship/king.sh $basedir allbams_final KING $original_path
 # ##### KING - END #####
 
 # ##  CORRECTKIN, KIN AND NGSRELATE TAKE LONG TIME 
 # ##### KIN - START #####
-# ./kin.sh $basedir
+# ./scripts/kinship/kin.sh $basedir
 # cd $original_path
 # ##### KIN - END #####
 
 # ##### correctKin - START #####
 # # Includes special type of variant Calling for lcmlkin
-# ./correctKin.sh $basedir
+# ./scripts/kinship/correctKin.sh $basedir
 # cd $original_path
 # ##### correctKin - END #####
 
 # ##### NGSRELATE -START #####
-# ./relate.sh $basedir
+# ./scripts/kinship/relate.sh $basedir
 # cd $original_path
 # ##### NGSRELATE - END #####
 

@@ -61,7 +61,7 @@ KIN -I $PWD -O $PWD/KIN_results/ -p $p_0 #-i 1000000
 
 # source ~/miniconda3/etc/profile.d/conda.sh
 # conda activate kin-3.1.3
-# # source ./kin.sh cov10
+# # source ./scripts/kinship/kin.sh cov10
 
 # start=$(date +%s.%N)
 

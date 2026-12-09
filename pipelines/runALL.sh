@@ -25,7 +25,7 @@
 #             log_file="${sim}/${d}/cov${cov}/many_kinships.log"
 
 #             # Create a new screen session with the specified name and run the script
-#             screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./fullSim2.sh $sim $d $cov"
+#             screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./pipelines/fullSim2.sh $sim $d $cov"
 #         done
 #     done
 # done
@@ -67,12 +67,12 @@ for sim in "${simulation_names[@]}"; do
             log_file="${sim}/${d}/cov${cov}/many_kinships.log"
 
             # Create a new screen session with the specified name and run the script
-            screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./read.sh $sim $d $cov "
+            screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./scripts/kinship/read.sh $sim $d $cov "
         done
     done
 done
 
-            # screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./fullSim2.sh $sim/$d/cov$cov allbams_final_KING_bf KING $PWD "
+            # screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./pipelines/fullSim2.sh $sim/$d/cov$cov allbams_final_KING_bf KING $PWD "
 
 
 # ll=("founder0" "founder1" "founder10" "founder11" "founder12" "founder13" "founder14" "founder15" "founder16" "founder17" "founder17" "founder18" "founder19" "founder2" "founder20" "founder21" "founder22" "founder23" "founder24" "founder25" "founder26" "founder27" "founder28" "founder29" "founder3" "founder4" "founder5" "founder6" "founder7" "founder8" "founder9")         
@@ -107,7 +107,7 @@ done
 # log_file="faroe/many_kinships2.log"
 
 # # Create a new screen session with the specified name and run the script
-# screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./correctKin_realData.sh "
+# screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./scripts/real_data/correctKin_realData.sh "
 
 
 

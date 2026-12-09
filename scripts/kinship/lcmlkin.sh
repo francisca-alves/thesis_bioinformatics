@@ -3,7 +3,7 @@
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate thesis
 
-# run eg: ./lcmlkin.sh sim1/no_deam/cov10
+# run eg: ./scripts/kinship/lcmlkin.sh sim1/no_deam/cov10
 start=$(date +%s.%N)
 # bams to vcf
 basedir=$PWD/$1
