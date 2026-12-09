@@ -95,12 +95,12 @@ cd $basedir
 ## PLINK - END ##
 
 # ## READ - START ##
-# ./read.sh
+# ./scripts/kinship/read.sh
 # ## READ - END ##
 
 
 # ## LMCLKIN - START ###
-# ./lcmlkin_realData.sh
+# ./scripts/real_data/lcmlkin_realData.sh
 # ## LMCLKIN - END ###
 
 
@@ -109,7 +109,7 @@ cd $basedir
 # ## RELATE - END ##
 
 # ## CORRECTKIN - START ##
-# ./correctKin_realData.sh
+# ./scripts/real_data/correctKin_realData.sh
 # ## CORRECTKIN - END ##
 
 

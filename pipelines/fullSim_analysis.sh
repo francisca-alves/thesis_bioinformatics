@@ -45,7 +45,7 @@ conda activate thesis
 # ## CORRECTKIN - END ###
 
 # dir_list=("plink" "lcmlkin" "relateREAL")
-# python merger.py "${dir_list[@]}" $PWD/results/merged_ALL.txt
+# python scripts/evaluation/merger.py "${dir_list[@]}" $PWD/results/merged_ALL.txt
 
 # ##### KING - START #####
 # mkdir -p results/king
@@ -105,7 +105,7 @@ python helper_files/join_sameProgram.py $dir4/READ_list.txt $dir4/READ.txt
 # # dir_str=$(IFS=','; echo "${dir_list[*]}")
 
 # # for prefix in A_2 FC_3 FS_1 GP_2 HC_4 HS_2 PO_1 Unrelated_Unrelated; do
-# #     python merger.py "$prefix" "$dir_str"
+# #     python scripts/evaluation/merger.py "$prefix" "$dir_str"
 # # done
 
 

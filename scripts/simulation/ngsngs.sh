@@ -9,7 +9,7 @@
 # cmd should be: screen -S -L source sim1 ./fullSim.sh sim1 no_deam 10
 # example cmd:  source screen -S variantCall_childA -L -Logfile sim1/no_deam/cov10/screen_childA.log  ./fullSim.sh sim1 no_deam 10
 
-# screen -S manyKinships -L -Logfile sim1/no_deam/cov10/many_kinships.log -dm bash -c "source ./fullSim2.sh sim1 no_deam 10"
+# screen -S manyKinships -L -Logfile sim1/no_deam/cov10/many_kinships.log -dm bash -c "source ./pipelines/fullSim2.sh sim1 no_deam 10"
 
 original_path=$PWD
 

@@ -17,7 +17,7 @@ for sim in "${simulation_names[@]}"; do
             log_file="${sim}/${d}/cov${cov}/many_kinships.log"
 
             # Create a new screen session with the specified name and run the script
-            screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./relate.sh $sim $d $cov"
+            screen -S "$session_name" -L -Logfile "$log_file" -dm bash -c "source ./scripts/kinship/relate.sh $sim $d $cov"
         done
     done
 done
